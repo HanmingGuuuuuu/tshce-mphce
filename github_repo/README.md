@@ -137,8 +137,7 @@ python scripts/run_gmmc.py --mode real --data_path data/cs-training.csv
 @phdthesis{zhang2018credit,
   title={我国小微企业贷款信用风险评估模型研究},
   author={张润驰},
-  year={2018},
-  school={湖南大学}
+  year={2018}
 }
 ```
 
@@ -186,8 +185,7 @@ python scripts/run_gmmc.py --mode real --data_path data/cs-training.csv
 @phdthesis{zhang2018credit,
   title={我国小微企业贷款信用风险评估模型研究},
   author={张润驰},
-  year={2018},
-  school={湖南大学}
+  year={2018}
 }
 ```
 
